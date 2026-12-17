@@ -272,9 +272,11 @@ html:has(.not-found) .trilha:not([data-state=on]){display:none}
   bottom:-22px;
   width:68px;
   height:68px;
+  padding-top:2px;
   display:grid;
   place-items:center;
   align-content:center;
+  row-gap:4px;
   color:var(--paper);
   background:var(--ink);
   clip-path:polygon(50% 3%,90% 22%,99% 65%,72% 97%,28% 97%,1% 65%,10% 22%);
@@ -304,12 +306,12 @@ html:has(.not-found) .trilha:not([data-state=on]){display:none}
   font-size:10px;
   letter-spacing:.18em;
   text-transform:uppercase;
-  line-height:1;
+  line-height:1.1;
   color:var(--aqua);
 }
 .nf-seal b{
   position:relative;
-  font:900 32px/.9 var(--display);
+  font:900 28px/1 var(--display);
   color:var(--paper);
 }
 
@@ -474,8 +476,8 @@ html:has(.not-found) .trilha:not([data-state=on]){display:none}
   .nf-card{transform:none}
   .nf-card::before{display:none}
   .nf-head{padding-right:74px}
-  .nf-seal{width:62px;height:62px;bottom:-18px}
-  .nf-seal b{font-size:28px}
+  .nf-seal{width:62px;height:62px;bottom:-18px;row-gap:3px}
+  .nf-seal b{font-size:24px}
   .nf-paper{padding:20px 18px;box-shadow:none}
   .nf-title{font-size:30px;padding-right:42px}
   .nf-copy{font-size:18px}
